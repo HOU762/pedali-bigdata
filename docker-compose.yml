@@ -1,0 +1,171 @@
+# Pedali.ma — plateforme Big Data (Écosystème Big Data 2, EMSI 5e année)
+# Kafka (KRaft) + Spark 3.5 standalone (1 Master, 2 Workers) + MinIO + Jupyter/PySpark
+# Testé pour Apple Silicon (arm64) et x86_64 : toutes les images sont multi-architecture.
+
+x-spark-common: &spark-common
+  image: pedali/spark:3.5.3
+  volumes:
+    - ./:/workspace
+  networks: [pedali]
+
+services:
+
+  # --------------------------------------------------------------------------
+  # Kafka en mode KRaft (sans ZooKeeper), un seul nœud broker + controller
+  # --------------------------------------------------------------------------
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: kafka
+    hostname: kafka
+    ports:
+      - "9094:9094"          # accès depuis le Mac : localhost:9094
+    environment:
+      CLUSTER_ID: "4L6g3nShT-eMCtK--X86sw"   # UUID base64 (22 car.) requis par KRaft
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "false"
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_HEAP_OPTS: "-Xms512m -Xmx512m"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-broker-api-versions.sh --bootstrap-server kafka:9092 > /dev/null 2>&1"]
+      interval: 10s
+      timeout: 10s
+      retries: 12
+      start_period: 20s
+    networks: [pedali]
+
+  # Création du topic `trips` (3 partitions) puis arrêt
+  kafka-init:
+    image: apache/kafka:3.8.0
+    container_name: kafka-init
+    depends_on:
+      kafka:
+        condition: service_healthy
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists \
+          --topic trips --partitions 3 --replication-factor 1
+        /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --describe --topic trips
+    restart: "no"
+    networks: [pedali]
+
+  # --------------------------------------------------------------------------
+  # MinIO : Data Lake compatible S3 (API :9000, console :9001)
+  # --------------------------------------------------------------------------
+  minio:
+    # MinIO a supprimé minio/minio et minio/mc de Docker Hub (sept. 2026) et bloqué quay.io :
+    # on utilise les images Chainguard, gratuites, construites depuis les sources, amd64 + arm64.
+    image: cgr.dev/chainguard/minio:latest
+    container_name: minio
+    hostname: minio
+    command: ["server", "/data", "--console-address", ":9001"]
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes:
+      - minio-data:/data
+    networks: [pedali]
+
+  # Création du bucket `lake` puis arrêt.
+  # Image sans shell : l'alias `local` est défini par la variable MC_HOST_local,
+  # et le conteneur redémarre tant que MinIO n'est pas prêt (restart: on-failure).
+  minio-init:
+    image: cgr.dev/chainguard/minio-client:latest
+    container_name: minio-init
+    depends_on: [minio]
+    environment:
+      MC_HOST_local: http://minioadmin:minioadmin@minio:9000
+    entrypoint: ["mc", "--config-dir", "/tmp/.mc"]
+    command: ["mb", "--ignore-existing", "local/lake"]
+    restart: on-failure
+    networks: [pedali]
+
+  # Client mc à la demande : docker compose run --rm mc ls --recursive local/lake/
+  mc:
+    image: cgr.dev/chainguard/minio-client:latest
+    profiles: [tools]
+    depends_on: [minio]
+    environment:
+      MC_HOST_local: http://minioadmin:minioadmin@minio:9000
+    entrypoint: ["mc", "--config-dir", "/tmp/.mc"]
+    volumes:
+      - ./data:/data
+    networks: [pedali]
+
+  # --------------------------------------------------------------------------
+  # Spark standalone : 1 Master + 2 Workers (2 cœurs / 1,5 Go chacun, réglé pour un Mac 8 Go)
+  # --------------------------------------------------------------------------
+  spark-master:
+    <<: *spark-common
+    build: ./docker/spark     # seul service qui construit l'image pedali/spark:3.5.3
+    container_name: spark-master
+    hostname: spark-master
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master",
+              "--host", "spark-master", "--port", "7077", "--webui-port", "8080"]
+    ports:
+      - "8080:8080"          # Spark Master UI
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+
+  spark-worker-1:
+    <<: *spark-common
+    pull_policy: never        # réutilise l'image construite par spark-master
+    container_name: spark-worker-1
+    hostname: spark-worker-1
+    depends_on: [spark-master]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
+              "spark://spark-master:7077", "--cores", "2", "--memory", "1536m", "--webui-port", "8081"]
+    ports:
+      - "8081:8081"
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+
+  spark-worker-2:
+    <<: *spark-common
+    pull_policy: never        # réutilise l'image construite par spark-master
+    container_name: spark-worker-2
+    hostname: spark-worker-2
+    depends_on: [spark-master]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker",
+              "spark://spark-master:7077", "--cores", "2", "--memory", "1536m", "--webui-port", "8081"]
+    ports:
+      - "8082:8081"
+    environment:
+      SPARK_DAEMON_MEMORY: 512m
+
+  # --------------------------------------------------------------------------
+  # Jupyter Lab : héberge le driver PySpark (Spark UI de l'application : :4040)
+  # --------------------------------------------------------------------------
+  jupyter:
+    <<: *spark-common
+    pull_policy: never        # réutilise l'image construite par spark-master
+    container_name: jupyter
+    hostname: jupyter
+    depends_on: [spark-master, kafka, minio]
+    command: ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--allow-root",
+              "--ServerApp.token=", "--ServerApp.password=", "--ServerApp.root_dir=/workspace"]
+    ports:
+      - "8888:8888"          # Jupyter Lab
+      - "4040:4040"          # Spark UI de l'application (DAG, stages)
+      - "4041:4041"          # 2e application éventuelle
+
+networks:
+  pedali:
+    name: pedali
+
+volumes:
+  minio-data:

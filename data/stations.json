@@ -1,0 +1,400 @@
+{"station_id": "S-CAS-001", "name": "Casa-Voyageurs (gare principale)", "city": "Casablanca", "district": "Casa-Voyageurs", "zone_type": "gare", "capacity": 40, "latitude": 33.5893, "longitude": -7.5906}
+{"station_id": "S-CAS-002", "name": "Casa-Voyageurs 02", "city": "Casablanca", "district": "Casa-Voyageurs", "zone_type": "gare", "capacity": 33, "latitude": 33.589205, "longitude": -7.592756}
+{"station_id": "S-CAS-003", "name": "Casa-Voyageurs 03", "city": "Casablanca", "district": "Casa-Voyageurs", "zone_type": "gare", "capacity": 40, "latitude": 33.589084, "longitude": -7.593646}
+{"station_id": "S-CAS-004", "name": "Casa-Voyageurs 04", "city": "Casablanca", "district": "Casa-Voyageurs", "zone_type": "gare", "capacity": 39, "latitude": 33.584849, "longitude": -7.592166}
+{"station_id": "S-CAS-005", "name": "Casa-Port 01", "city": "Casablanca", "district": "Casa-Port", "zone_type": "gare", "capacity": 33, "latitude": 33.60274, "longitude": -7.612118}
+{"station_id": "S-CAS-006", "name": "Casa-Port 02", "city": "Casablanca", "district": "Casa-Port", "zone_type": "gare", "capacity": 38, "latitude": 33.597216, "longitude": -7.614767}
+{"station_id": "S-CAS-007", "name": "Casa-Port 03", "city": "Casablanca", "district": "Casa-Port", "zone_type": "gare", "capacity": 38, "latitude": 33.597886, "longitude": -7.615233}
+{"station_id": "S-CAS-008", "name": "Casa-Port 04", "city": "Casablanca", "district": "Casa-Port", "zone_type": "gare", "capacity": 34, "latitude": 33.595985, "longitude": -7.611585}
+{"station_id": "S-CAS-009", "name": "Maarif 01", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 25, "latitude": 33.586845, "longitude": -7.632762}
+{"station_id": "S-CAS-010", "name": "Maarif 02", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 24, "latitude": 33.579581, "longitude": -7.62844}
+{"station_id": "S-CAS-011", "name": "Maarif 03", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 23, "latitude": 33.582212, "longitude": -7.635991}
+{"station_id": "S-CAS-012", "name": "Maarif 04", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 31, "latitude": 33.583348, "longitude": -7.631875}
+{"station_id": "S-CAS-013", "name": "Maarif 05", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 34, "latitude": 33.583471, "longitude": -7.637707}
+{"station_id": "S-CAS-014", "name": "Maarif 06", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 32, "latitude": 33.585891, "longitude": -7.633796}
+{"station_id": "S-CAS-015", "name": "Maarif 07", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 31, "latitude": 33.581595, "longitude": -7.63125}
+{"station_id": "S-CAS-016", "name": "Maarif 08", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 21, "latitude": 33.580847, "longitude": -7.637717}
+{"station_id": "S-CAS-017", "name": "Maarif 09", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 22, "latitude": 33.582633, "longitude": -7.638206}
+{"station_id": "S-CAS-018", "name": "Maarif 10", "city": "Casablanca", "district": "Maarif", "zone_type": "centre_affaires", "capacity": 32, "latitude": 33.585331, "longitude": -7.637451}
+{"station_id": "S-CAS-019", "name": "Casablanca Finance City 01", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 31, "latitude": 33.56463, "longitude": -7.663568}
+{"station_id": "S-CAS-020", "name": "Casablanca Finance City 02", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 28, "latitude": 33.565165, "longitude": -7.658941}
+{"station_id": "S-CAS-021", "name": "Casablanca Finance City 03", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 22, "latitude": 33.564669, "longitude": -7.665953}
+{"station_id": "S-CAS-022", "name": "Casablanca Finance City 04", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 27, "latitude": 33.5685, "longitude": -7.656559}
+{"station_id": "S-CAS-023", "name": "Casablanca Finance City 05", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 27, "latitude": 33.564917, "longitude": -7.659204}
+{"station_id": "S-CAS-024", "name": "Casablanca Finance City 06", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 21, "latitude": 33.568957, "longitude": -7.665467}
+{"station_id": "S-CAS-025", "name": "Casablanca Finance City 07", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 30, "latitude": 33.569027, "longitude": -7.66038}
+{"station_id": "S-CAS-026", "name": "Casablanca Finance City 08", "city": "Casablanca", "district": "Casablanca Finance City", "zone_type": "centre_affaires", "capacity": 30, "latitude": 33.569623, "longitude": -7.659345}
+{"station_id": "S-CAS-027", "name": "Sidi Maarouf 01", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 34, "latitude": 33.527515, "longitude": -7.639986}
+{"station_id": "S-CAS-028", "name": "Sidi Maarouf 02", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 28, "latitude": 33.531302, "longitude": -7.638121}
+{"station_id": "S-CAS-029", "name": "Sidi Maarouf 03", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 32, "latitude": 33.525805, "longitude": -7.637571}
+{"station_id": "S-CAS-030", "name": "Sidi Maarouf 04", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 24, "latitude": 33.533242, "longitude": -7.640065}
+{"station_id": "S-CAS-031", "name": "Sidi Maarouf 05", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 21, "latitude": 33.533237, "longitude": -7.637505}
+{"station_id": "S-CAS-032", "name": "Sidi Maarouf 06", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 25, "latitude": 33.532867, "longitude": -7.635084}
+{"station_id": "S-CAS-033", "name": "Sidi Maarouf 07", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 22, "latitude": 33.525765, "longitude": -7.637296}
+{"station_id": "S-CAS-034", "name": "Sidi Maarouf 08", "city": "Casablanca", "district": "Sidi Maarouf", "zone_type": "centre_affaires", "capacity": 34, "latitude": 33.527245, "longitude": -7.642273}
+{"station_id": "S-CAS-035", "name": "Centre-ville 01", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 15, "latitude": 33.598856, "longitude": -7.619851}
+{"station_id": "S-CAS-036", "name": "Centre-ville 02", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 23, "latitude": 33.598343, "longitude": -7.615482}
+{"station_id": "S-CAS-037", "name": "Centre-ville 03", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 24, "latitude": 33.592464, "longitude": -7.614214}
+{"station_id": "S-CAS-038", "name": "Centre-ville 04", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 23, "latitude": 33.591595, "longitude": -7.617777}
+{"station_id": "S-CAS-039", "name": "Centre-ville 05", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 18, "latitude": 33.595399, "longitude": -7.625361}
+{"station_id": "S-CAS-040", "name": "Centre-ville 06", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 21, "latitude": 33.593493, "longitude": -7.61324}
+{"station_id": "S-CAS-041", "name": "Centre-ville 07", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 15, "latitude": 33.595165, "longitude": -7.621522}
+{"station_id": "S-CAS-042", "name": "Centre-ville 08", "city": "Casablanca", "district": "Centre-ville", "zone_type": "tourisme", "capacity": 18, "latitude": 33.590839, "longitude": -7.618642}
+{"station_id": "S-CAS-043", "name": "Habous 01", "city": "Casablanca", "district": "Habous", "zone_type": "tourisme", "capacity": 24, "latitude": 33.581759, "longitude": -7.602305}
+{"station_id": "S-CAS-044", "name": "Habous 02", "city": "Casablanca", "district": "Habous", "zone_type": "tourisme", "capacity": 17, "latitude": 33.578151, "longitude": -7.594839}
+{"station_id": "S-CAS-045", "name": "Habous 03", "city": "Casablanca", "district": "Habous", "zone_type": "tourisme", "capacity": 17, "latitude": 33.576429, "longitude": -7.597834}
+{"station_id": "S-CAS-046", "name": "Habous 04", "city": "Casablanca", "district": "Habous", "zone_type": "tourisme", "capacity": 19, "latitude": 33.572782, "longitude": -7.599306}
+{"station_id": "S-CAS-047", "name": "Habous 05", "city": "Casablanca", "district": "Habous", "zone_type": "tourisme", "capacity": 20, "latitude": 33.576092, "longitude": -7.597641}
+{"station_id": "S-CAS-048", "name": "Ain Diab 01", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 21, "latitude": 33.59293, "longitude": -7.682393}
+{"station_id": "S-CAS-049", "name": "Ain Diab 02", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 18, "latitude": 33.595774, "longitude": -7.682745}
+{"station_id": "S-CAS-050", "name": "Ain Diab 03", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 25, "latitude": 33.587335, "longitude": -7.676761}
+{"station_id": "S-CAS-051", "name": "Ain Diab 04", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 23, "latitude": 33.586979, "longitude": -7.678022}
+{"station_id": "S-CAS-052", "name": "Ain Diab 05", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 16, "latitude": 33.591048, "longitude": -7.675653}
+{"station_id": "S-CAS-053", "name": "Ain Diab 06", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 18, "latitude": 33.588336, "longitude": -7.681982}
+{"station_id": "S-CAS-054", "name": "Ain Diab 07", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 25, "latitude": 33.59513, "longitude": -7.679776}
+{"station_id": "S-CAS-055", "name": "Ain Diab 08", "city": "Casablanca", "district": "Ain Diab", "zone_type": "plage", "capacity": 15, "latitude": 33.592192, "longitude": -7.679355}
+{"station_id": "S-CAS-056", "name": "Ain Chock 01", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 23, "latitude": 33.54951, "longitude": -7.597418}
+{"station_id": "S-CAS-057", "name": "Ain Chock 02", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 28, "latitude": 33.542168, "longitude": -7.599688}
+{"station_id": "S-CAS-058", "name": "Ain Chock 03", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 29, "latitude": 33.546802, "longitude": -7.600927}
+{"station_id": "S-CAS-059", "name": "Ain Chock 04", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 27, "latitude": 33.54518, "longitude": -7.595096}
+{"station_id": "S-CAS-060", "name": "Ain Chock 05", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 21, "latitude": 33.546771, "longitude": -7.594591}
+{"station_id": "S-CAS-061", "name": "Ain Chock 06", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 26, "latitude": 33.542334, "longitude": -7.595838}
+{"station_id": "S-CAS-062", "name": "Ain Chock 07", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 30, "latitude": 33.544517, "longitude": -7.604381}
+{"station_id": "S-CAS-063", "name": "Ain Chock 08", "city": "Casablanca", "district": "Ain Chock", "zone_type": "universite", "capacity": 20, "latitude": 33.542355, "longitude": -7.604154}
+{"station_id": "S-CAS-064", "name": "Hay Hassani 01", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 13, "latitude": 33.55818, "longitude": -7.676525}
+{"station_id": "S-CAS-065", "name": "Hay Hassani 02", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 24, "latitude": 33.560986, "longitude": -7.677}
+{"station_id": "S-CAS-066", "name": "Hay Hassani 03", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 24, "latitude": 33.560819, "longitude": -7.677787}
+{"station_id": "S-CAS-067", "name": "Hay Hassani 04", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 24, "latitude": 33.562387, "longitude": -7.681499}
+{"station_id": "S-CAS-068", "name": "Hay Hassani 05", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 13, "latitude": 33.562993, "longitude": -7.684572}
+{"station_id": "S-CAS-069", "name": "Hay Hassani 06", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 10, "latitude": 33.561212, "longitude": -7.680007}
+{"station_id": "S-CAS-070", "name": "Hay Hassani 07", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 17, "latitude": 33.564748, "longitude": -7.682842}
+{"station_id": "S-CAS-071", "name": "Hay Hassani 08", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 16, "latitude": 33.557811, "longitude": -7.679762}
+{"station_id": "S-CAS-072", "name": "Hay Hassani 09", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 15, "latitude": 33.564099, "longitude": -7.68346}
+{"station_id": "S-CAS-073", "name": "Hay Hassani 10", "city": "Casablanca", "district": "Hay Hassani", "zone_type": "residentiel", "capacity": 18, "latitude": 33.563304, "longitude": -7.680367}
+{"station_id": "S-CAS-074", "name": "Oulfa 01", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 19, "latitude": 33.549136, "longitude": -7.681074}
+{"station_id": "S-CAS-075", "name": "Oulfa 02", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 25, "latitude": 33.55138, "longitude": -7.676115}
+{"station_id": "S-CAS-076", "name": "Oulfa 03", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 11, "latitude": 33.547387, "longitude": -7.672564}
+{"station_id": "S-CAS-077", "name": "Oulfa 04", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 20, "latitude": 33.544041, "longitude": -7.67629}
+{"station_id": "S-CAS-078", "name": "Oulfa 05", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 15, "latitude": 33.546887, "longitude": -7.67578}
+{"station_id": "S-CAS-079", "name": "Oulfa 06", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 15, "latitude": 33.546716, "longitude": -7.675076}
+{"station_id": "S-CAS-080", "name": "Oulfa 07", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 17, "latitude": 33.549284, "longitude": -7.674299}
+{"station_id": "S-CAS-081", "name": "Oulfa 08", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 17, "latitude": 33.551197, "longitude": -7.676474}
+{"station_id": "S-CAS-082", "name": "Oulfa 09", "city": "Casablanca", "district": "Oulfa", "zone_type": "residentiel", "capacity": 12, "latitude": 33.551974, "longitude": -7.673784}
+{"station_id": "S-CAS-083", "name": "Sidi Moumen 01", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 20, "latitude": 33.581981, "longitude": -7.522102}
+{"station_id": "S-CAS-084", "name": "Sidi Moumen 02", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 20, "latitude": 33.586477, "longitude": -7.514001}
+{"station_id": "S-CAS-085", "name": "Sidi Moumen 03", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 19, "latitude": 33.582911, "longitude": -7.518075}
+{"station_id": "S-CAS-086", "name": "Sidi Moumen 04", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 12, "latitude": 33.588288, "longitude": -7.521887}
+{"station_id": "S-CAS-087", "name": "Sidi Moumen 05", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 13, "latitude": 33.584623, "longitude": -7.520431}
+{"station_id": "S-CAS-088", "name": "Sidi Moumen 06", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 18, "latitude": 33.585335, "longitude": -7.518296}
+{"station_id": "S-CAS-089", "name": "Sidi Moumen 07", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 12, "latitude": 33.583857, "longitude": -7.518086}
+{"station_id": "S-CAS-090", "name": "Sidi Moumen 08", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 15, "latitude": 33.581551, "longitude": -7.515565}
+{"station_id": "S-CAS-091", "name": "Sidi Moumen 09", "city": "Casablanca", "district": "Sidi Moumen", "zone_type": "residentiel", "capacity": 19, "latitude": 33.581563, "longitude": -7.521149}
+{"station_id": "S-CAS-092", "name": "Sidi Bernoussi 01", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 10, "latitude": 33.612202, "longitude": -7.510406}
+{"station_id": "S-CAS-093", "name": "Sidi Bernoussi 02", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 13, "latitude": 33.603852, "longitude": -7.511779}
+{"station_id": "S-CAS-094", "name": "Sidi Bernoussi 03", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 13, "latitude": 33.611471, "longitude": -7.505315}
+{"station_id": "S-CAS-095", "name": "Sidi Bernoussi 04", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 14, "latitude": 33.607758, "longitude": -7.516097}
+{"station_id": "S-CAS-096", "name": "Sidi Bernoussi 05", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 20, "latitude": 33.605776, "longitude": -7.512067}
+{"station_id": "S-CAS-097", "name": "Sidi Bernoussi 06", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 18, "latitude": 33.606383, "longitude": -7.512181}
+{"station_id": "S-CAS-098", "name": "Sidi Bernoussi 07", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 11, "latitude": 33.607973, "longitude": -7.505399}
+{"station_id": "S-CAS-099", "name": "Sidi Bernoussi 08", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 18, "latitude": 33.606548, "longitude": -7.509092}
+{"station_id": "S-CAS-100", "name": "Sidi Bernoussi 09", "city": "Casablanca", "district": "Sidi Bernoussi", "zone_type": "residentiel", "capacity": 14, "latitude": 33.607433, "longitude": -7.508824}
+{"station_id": "S-CAS-101", "name": "Hay Mohammadi 01", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 24, "latitude": 33.597677, "longitude": -7.55985}
+{"station_id": "S-CAS-102", "name": "Hay Mohammadi 02", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 10, "latitude": 33.594403, "longitude": -7.562891}
+{"station_id": "S-CAS-103", "name": "Hay Mohammadi 03", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 14, "latitude": 33.599696, "longitude": -7.565732}
+{"station_id": "S-CAS-104", "name": "Hay Mohammadi 04", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 14, "latitude": 33.600018, "longitude": -7.56912}
+{"station_id": "S-CAS-105", "name": "Hay Mohammadi 05", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 21, "latitude": 33.601412, "longitude": -7.563898}
+{"station_id": "S-CAS-106", "name": "Hay Mohammadi 06", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 11, "latitude": 33.59946, "longitude": -7.57088}
+{"station_id": "S-CAS-107", "name": "Hay Mohammadi 07", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 17, "latitude": 33.599268, "longitude": -7.559057}
+{"station_id": "S-CAS-108", "name": "Hay Mohammadi 08", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 23, "latitude": 33.595331, "longitude": -7.560798}
+{"station_id": "S-CAS-109", "name": "Hay Mohammadi 09", "city": "Casablanca", "district": "Hay Mohammadi", "zone_type": "residentiel", "capacity": 17, "latitude": 33.597983, "longitude": -7.571386}
+{"station_id": "S-CAS-110", "name": "Bourgogne 01", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 15, "latitude": 33.600956, "longitude": -7.638896}
+{"station_id": "S-CAS-111", "name": "Bourgogne 02", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 20, "latitude": 33.600999, "longitude": -7.637058}
+{"station_id": "S-CAS-112", "name": "Bourgogne 03", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 17, "latitude": 33.591947, "longitude": -7.634985}
+{"station_id": "S-CAS-113", "name": "Bourgogne 04", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 13, "latitude": 33.596648, "longitude": -7.641251}
+{"station_id": "S-CAS-114", "name": "Bourgogne 05", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 25, "latitude": 33.599235, "longitude": -7.637036}
+{"station_id": "S-CAS-115", "name": "Bourgogne 06", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 24, "latitude": 33.597033, "longitude": -7.640789}
+{"station_id": "S-CAS-116", "name": "Bourgogne 07", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 17, "latitude": 33.597367, "longitude": -7.641457}
+{"station_id": "S-CAS-117", "name": "Bourgogne 08", "city": "Casablanca", "district": "Bourgogne", "zone_type": "residentiel", "capacity": 22, "latitude": 33.594637, "longitude": -7.64058}
+{"station_id": "S-CAS-118", "name": "Belvedere 01", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 18, "latitude": 33.598033, "longitude": -7.582791}
+{"station_id": "S-CAS-119", "name": "Belvedere 02", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 20, "latitude": 33.592812, "longitude": -7.580226}
+{"station_id": "S-CAS-120", "name": "Belvedere 03", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 18, "latitude": 33.599911, "longitude": -7.575843}
+{"station_id": "S-CAS-121", "name": "Belvedere 04", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 18, "latitude": 33.598215, "longitude": -7.580638}
+{"station_id": "S-CAS-122", "name": "Belvedere 05", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 21, "latitude": 33.595134, "longitude": -7.580722}
+{"station_id": "S-CAS-123", "name": "Belvedere 06", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 13, "latitude": 33.594208, "longitude": -7.574913}
+{"station_id": "S-CAS-124", "name": "Belvedere 07", "city": "Casablanca", "district": "Belvedere", "zone_type": "residentiel", "capacity": 18, "latitude": 33.593035, "longitude": -7.581859}
+{"station_id": "S-CAS-125", "name": "Californie 01", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 16, "latitude": 33.531955, "longitude": -7.619467}
+{"station_id": "S-CAS-126", "name": "Californie 02", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 20, "latitude": 33.535943, "longitude": -7.618339}
+{"station_id": "S-CAS-127", "name": "Californie 03", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 13, "latitude": 33.530797, "longitude": -7.624367}
+{"station_id": "S-CAS-128", "name": "Californie 04", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 19, "latitude": 33.531578, "longitude": -7.614786}
+{"station_id": "S-CAS-129", "name": "Californie 05", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 19, "latitude": 33.530973, "longitude": -7.615313}
+{"station_id": "S-CAS-130", "name": "Californie 06", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 22, "latitude": 33.534434, "longitude": -7.615503}
+{"station_id": "S-CAS-131", "name": "Californie 07", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 19, "latitude": 33.536634, "longitude": -7.623052}
+{"station_id": "S-CAS-132", "name": "Californie 08", "city": "Casablanca", "district": "Californie", "zone_type": "residentiel", "capacity": 19, "latitude": 33.534725, "longitude": -7.623563}
+{"station_id": "S-CAS-133", "name": "Oasis 01", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 20, "latitude": 33.552389, "longitude": -7.626523}
+{"station_id": "S-CAS-134", "name": "Oasis 02", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 16, "latitude": 33.551565, "longitude": -7.626432}
+{"station_id": "S-CAS-135", "name": "Oasis 03", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 15, "latitude": 33.556046, "longitude": -7.632451}
+{"station_id": "S-CAS-136", "name": "Oasis 04", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 20, "latitude": 33.554078, "longitude": -7.622868}
+{"station_id": "S-CAS-137", "name": "Oasis 05", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 17, "latitude": 33.556573, "longitude": -7.628587}
+{"station_id": "S-CAS-138", "name": "Oasis 06", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 16, "latitude": 33.555701, "longitude": -7.622762}
+{"station_id": "S-CAS-139", "name": "Oasis 07", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 25, "latitude": 33.556982, "longitude": -7.627289}
+{"station_id": "S-CAS-140", "name": "Oasis 08", "city": "Casablanca", "district": "Oasis", "zone_type": "residentiel", "capacity": 24, "latitude": 33.555488, "longitude": -7.633023}
+{"station_id": "S-RAB-001", "name": "Rabat-Ville (gare principale)", "city": "Rabat", "district": "Rabat-Ville", "zone_type": "gare", "capacity": 36, "latitude": 34.016, "longitude": -6.835}
+{"station_id": "S-RAB-002", "name": "Rabat-Ville 02", "city": "Rabat", "district": "Rabat-Ville", "zone_type": "gare", "capacity": 36, "latitude": 34.011489, "longitude": -6.837802}
+{"station_id": "S-RAB-003", "name": "Rabat-Ville 03", "city": "Rabat", "district": "Rabat-Ville", "zone_type": "gare", "capacity": 40, "latitude": 34.016143, "longitude": -6.830431}
+{"station_id": "S-RAB-004", "name": "Rabat-Agdal Gare 01", "city": "Rabat", "district": "Rabat-Agdal Gare", "zone_type": "gare", "capacity": 31, "latitude": 34.003491, "longitude": -6.853367}
+{"station_id": "S-RAB-005", "name": "Rabat-Agdal Gare 02", "city": "Rabat", "district": "Rabat-Agdal Gare", "zone_type": "gare", "capacity": 38, "latitude": 34.000925, "longitude": -6.844374}
+{"station_id": "S-RAB-006", "name": "Rabat-Agdal Gare 03", "city": "Rabat", "district": "Rabat-Agdal Gare", "zone_type": "gare", "capacity": 31, "latitude": 33.996563, "longitude": -6.851564}
+{"station_id": "S-RAB-007", "name": "Centre-ville Rabat 01", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 30, "latitude": 34.021156, "longitude": -6.839166}
+{"station_id": "S-RAB-008", "name": "Centre-ville Rabat 02", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 33, "latitude": 34.024078, "longitude": -6.838996}
+{"station_id": "S-RAB-009", "name": "Centre-ville Rabat 03", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 25, "latitude": 34.015308, "longitude": -6.836756}
+{"station_id": "S-RAB-010", "name": "Centre-ville Rabat 04", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 28, "latitude": 34.015411, "longitude": -6.834111}
+{"station_id": "S-RAB-011", "name": "Centre-ville Rabat 05", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 28, "latitude": 34.022501, "longitude": -6.839763}
+{"station_id": "S-RAB-012", "name": "Centre-ville Rabat 06", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 27, "latitude": 34.015325, "longitude": -6.835759}
+{"station_id": "S-RAB-013", "name": "Centre-ville Rabat 07", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 29, "latitude": 34.022496, "longitude": -6.833406}
+{"station_id": "S-RAB-014", "name": "Centre-ville Rabat 08", "city": "Rabat", "district": "Centre-ville Rabat", "zone_type": "centre_affaires", "capacity": 22, "latitude": 34.018659, "longitude": -6.832298}
+{"station_id": "S-RAB-015", "name": "Hay Riad 01", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 24, "latitude": 33.960236, "longitude": -6.872599}
+{"station_id": "S-RAB-016", "name": "Hay Riad 02", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 33, "latitude": 33.964166, "longitude": -6.872855}
+{"station_id": "S-RAB-017", "name": "Hay Riad 03", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 21, "latitude": 33.95697, "longitude": -6.874206}
+{"station_id": "S-RAB-018", "name": "Hay Riad 04", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 20, "latitude": 33.957851, "longitude": -6.873579}
+{"station_id": "S-RAB-019", "name": "Hay Riad 05", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 32, "latitude": 33.960488, "longitude": -6.880986}
+{"station_id": "S-RAB-020", "name": "Hay Riad 06", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 29, "latitude": 33.963484, "longitude": -6.87658}
+{"station_id": "S-RAB-021", "name": "Hay Riad 07", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 33, "latitude": 33.962831, "longitude": -6.879491}
+{"station_id": "S-RAB-022", "name": "Hay Riad 08", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 27, "latitude": 33.959619, "longitude": -6.879745}
+{"station_id": "S-RAB-023", "name": "Hay Riad 09", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 35, "latitude": 33.959459, "longitude": -6.870506}
+{"station_id": "S-RAB-024", "name": "Hay Riad 10", "city": "Rabat", "district": "Hay Riad", "zone_type": "centre_affaires", "capacity": 32, "latitude": 33.959527, "longitude": -6.874051}
+{"station_id": "S-RAB-025", "name": "Tour Hassan 01", "city": "Rabat", "district": "Tour Hassan", "zone_type": "tourisme", "capacity": 19, "latitude": 34.02647, "longitude": -6.826663}
+{"station_id": "S-RAB-026", "name": "Tour Hassan 02", "city": "Rabat", "district": "Tour Hassan", "zone_type": "tourisme", "capacity": 27, "latitude": 34.018785, "longitude": -6.82337}
+{"station_id": "S-RAB-027", "name": "Tour Hassan 03", "city": "Rabat", "district": "Tour Hassan", "zone_type": "tourisme", "capacity": 17, "latitude": 34.021844, "longitude": -6.826274}
+{"station_id": "S-RAB-028", "name": "Tour Hassan 04", "city": "Rabat", "district": "Tour Hassan", "zone_type": "tourisme", "capacity": 29, "latitude": 34.026843, "longitude": -6.818074}
+{"station_id": "S-RAB-029", "name": "Tour Hassan 05", "city": "Rabat", "district": "Tour Hassan", "zone_type": "tourisme", "capacity": 25, "latitude": 34.023853, "longitude": -6.819233}
+{"station_id": "S-RAB-030", "name": "Kasbah des Oudayas 01", "city": "Rabat", "district": "Kasbah des Oudayas", "zone_type": "tourisme", "capacity": 27, "latitude": 34.030849, "longitude": -6.83335}
+{"station_id": "S-RAB-031", "name": "Kasbah des Oudayas 02", "city": "Rabat", "district": "Kasbah des Oudayas", "zone_type": "tourisme", "capacity": 28, "latitude": 34.034711, "longitude": -6.837035}
+{"station_id": "S-RAB-032", "name": "Kasbah des Oudayas 03", "city": "Rabat", "district": "Kasbah des Oudayas", "zone_type": "tourisme", "capacity": 15, "latitude": 34.034357, "longitude": -6.834392}
+{"station_id": "S-RAB-033", "name": "Kasbah des Oudayas 04", "city": "Rabat", "district": "Kasbah des Oudayas", "zone_type": "tourisme", "capacity": 26, "latitude": 34.036417, "longitude": -6.834191}
+{"station_id": "S-RAB-034", "name": "Kasbah des Oudayas 05", "city": "Rabat", "district": "Kasbah des Oudayas", "zone_type": "tourisme", "capacity": 16, "latitude": 34.034319, "longitude": -6.834713}
+{"station_id": "S-RAB-035", "name": "Plage de Rabat 01", "city": "Rabat", "district": "Plage de Rabat", "zone_type": "plage", "capacity": 18, "latitude": 34.034448, "longitude": -6.846758}
+{"station_id": "S-RAB-036", "name": "Plage de Rabat 02", "city": "Rabat", "district": "Plage de Rabat", "zone_type": "plage", "capacity": 18, "latitude": 34.026429, "longitude": -6.849115}
+{"station_id": "S-RAB-037", "name": "Plage de Rabat 03", "city": "Rabat", "district": "Plage de Rabat", "zone_type": "plage", "capacity": 24, "latitude": 34.029072, "longitude": -6.847021}
+{"station_id": "S-RAB-038", "name": "Plage de Rabat 04", "city": "Rabat", "district": "Plage de Rabat", "zone_type": "plage", "capacity": 19, "latitude": 34.024879, "longitude": -6.84362}
+{"station_id": "S-RAB-039", "name": "Plage de Rabat 05", "city": "Rabat", "district": "Plage de Rabat", "zone_type": "plage", "capacity": 24, "latitude": 34.032331, "longitude": -6.840048}
+{"station_id": "S-RAB-040", "name": "Agdal 01", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 22, "latitude": 33.995955, "longitude": -6.861256}
+{"station_id": "S-RAB-041", "name": "Agdal 02", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 20, "latitude": 34.001119, "longitude": -6.850989}
+{"station_id": "S-RAB-042", "name": "Agdal 03", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 26, "latitude": 33.992383, "longitude": -6.857872}
+{"station_id": "S-RAB-043", "name": "Agdal 04", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 21, "latitude": 33.99626, "longitude": -6.858996}
+{"station_id": "S-RAB-044", "name": "Agdal 05", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 23, "latitude": 33.999011, "longitude": -6.859375}
+{"station_id": "S-RAB-045", "name": "Agdal 06", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 30, "latitude": 33.997242, "longitude": -6.857055}
+{"station_id": "S-RAB-046", "name": "Agdal 07", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 29, "latitude": 34.000025, "longitude": -6.851527}
+{"station_id": "S-RAB-047", "name": "Agdal 08", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 26, "latitude": 33.994266, "longitude": -6.850288}
+{"station_id": "S-RAB-048", "name": "Agdal 09", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 30, "latitude": 34.000979, "longitude": -6.85278}
+{"station_id": "S-RAB-049", "name": "Agdal 10", "city": "Rabat", "district": "Agdal", "zone_type": "universite", "capacity": 27, "latitude": 33.998844, "longitude": -6.858078}
+{"station_id": "S-RAB-050", "name": "Madinat Al Irfane 01", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 30, "latitude": 33.982698, "longitude": -6.865515}
+{"station_id": "S-RAB-051", "name": "Madinat Al Irfane 02", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 22, "latitude": 33.976073, "longitude": -6.863464}
+{"station_id": "S-RAB-052", "name": "Madinat Al Irfane 03", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 30, "latitude": 33.980638, "longitude": -6.869267}
+{"station_id": "S-RAB-053", "name": "Madinat Al Irfane 04", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 28, "latitude": 33.982002, "longitude": -6.868155}
+{"station_id": "S-RAB-054", "name": "Madinat Al Irfane 05", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 29, "latitude": 33.976371, "longitude": -6.863748}
+{"station_id": "S-RAB-055", "name": "Madinat Al Irfane 06", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 21, "latitude": 33.982666, "longitude": -6.867703}
+{"station_id": "S-RAB-056", "name": "Madinat Al Irfane 07", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 27, "latitude": 33.978288, "longitude": -6.863956}
+{"station_id": "S-RAB-057", "name": "Madinat Al Irfane 08", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 25, "latitude": 33.978999, "longitude": -6.869273}
+{"station_id": "S-RAB-058", "name": "Madinat Al Irfane 09", "city": "Rabat", "district": "Madinat Al Irfane", "zone_type": "universite", "capacity": 22, "latitude": 33.981541, "longitude": -6.865887}
+{"station_id": "S-RAB-059", "name": "Souissi 01", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 18, "latitude": 33.977697, "longitude": -6.826411}
+{"station_id": "S-RAB-060", "name": "Souissi 02", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 18, "latitude": 33.982296, "longitude": -6.83259}
+{"station_id": "S-RAB-061", "name": "Souissi 03", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 16, "latitude": 33.976004, "longitude": -6.830505}
+{"station_id": "S-RAB-062", "name": "Souissi 04", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 25, "latitude": 33.979705, "longitude": -6.831868}
+{"station_id": "S-RAB-063", "name": "Souissi 05", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 25, "latitude": 33.980244, "longitude": -6.825166}
+{"station_id": "S-RAB-064", "name": "Souissi 06", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 10, "latitude": 33.975675, "longitude": -6.829699}
+{"station_id": "S-RAB-065", "name": "Souissi 07", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 17, "latitude": 33.980292, "longitude": -6.828049}
+{"station_id": "S-RAB-066", "name": "Souissi 08", "city": "Rabat", "district": "Souissi", "zone_type": "residentiel", "capacity": 25, "latitude": 33.977401, "longitude": -6.831763}
+{"station_id": "S-RAB-067", "name": "Yacoub El Mansour 01", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 20, "latitude": 34.002772, "longitude": -6.880978}
+{"station_id": "S-RAB-068", "name": "Yacoub El Mansour 02", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 19, "latitude": 34.001937, "longitude": -6.883895}
+{"station_id": "S-RAB-069", "name": "Yacoub El Mansour 03", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 16, "latitude": 34.006962, "longitude": -6.882759}
+{"station_id": "S-RAB-070", "name": "Yacoub El Mansour 04", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 15, "latitude": 34.004865, "longitude": -6.888649}
+{"station_id": "S-RAB-071", "name": "Yacoub El Mansour 05", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 18, "latitude": 34.004831, "longitude": -6.887838}
+{"station_id": "S-RAB-072", "name": "Yacoub El Mansour 06", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 19, "latitude": 34.009539, "longitude": -6.885811}
+{"station_id": "S-RAB-073", "name": "Yacoub El Mansour 07", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 19, "latitude": 34.007648, "longitude": -6.89059}
+{"station_id": "S-RAB-074", "name": "Yacoub El Mansour 08", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 10, "latitude": 34.006103, "longitude": -6.882199}
+{"station_id": "S-RAB-075", "name": "Yacoub El Mansour 09", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 11, "latitude": 34.008175, "longitude": -6.881093}
+{"station_id": "S-RAB-076", "name": "Yacoub El Mansour 10", "city": "Rabat", "district": "Yacoub El Mansour", "zone_type": "residentiel", "capacity": 14, "latitude": 33.999976, "longitude": -6.887112}
+{"station_id": "S-RAB-077", "name": "Akkari 01", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 13, "latitude": 34.008076, "longitude": -6.870192}
+{"station_id": "S-RAB-078", "name": "Akkari 02", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 25, "latitude": 34.0035, "longitude": -6.867726}
+{"station_id": "S-RAB-079", "name": "Akkari 03", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 11, "latitude": 34.005988, "longitude": -6.861212}
+{"station_id": "S-RAB-080", "name": "Akkari 04", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 13, "latitude": 34.009749, "longitude": -6.867495}
+{"station_id": "S-RAB-081", "name": "Akkari 05", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 12, "latitude": 34.004034, "longitude": -6.861556}
+{"station_id": "S-RAB-082", "name": "Akkari 06", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 14, "latitude": 34.006408, "longitude": -6.869551}
+{"station_id": "S-RAB-083", "name": "Akkari 07", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 19, "latitude": 34.006078, "longitude": -6.865966}
+{"station_id": "S-RAB-084", "name": "Akkari 08", "city": "Rabat", "district": "Akkari", "zone_type": "residentiel", "capacity": 23, "latitude": 34.008018, "longitude": -6.863102}
+{"station_id": "S-RAB-085", "name": "Takaddoum 01", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 17, "latitude": 34.001063, "longitude": -6.819897}
+{"station_id": "S-RAB-086", "name": "Takaddoum 02", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 24, "latitude": 33.996532, "longitude": -6.81109}
+{"station_id": "S-RAB-087", "name": "Takaddoum 03", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 23, "latitude": 33.997504, "longitude": -6.816872}
+{"station_id": "S-RAB-088", "name": "Takaddoum 04", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 13, "latitude": 33.997842, "longitude": -6.817476}
+{"station_id": "S-RAB-089", "name": "Takaddoum 05", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 16, "latitude": 34.001375, "longitude": -6.808893}
+{"station_id": "S-RAB-090", "name": "Takaddoum 06", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 17, "latitude": 34.00242, "longitude": -6.813367}
+{"station_id": "S-RAB-091", "name": "Takaddoum 07", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 10, "latitude": 34.002002, "longitude": -6.813768}
+{"station_id": "S-RAB-092", "name": "Takaddoum 08", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 25, "latitude": 33.998719, "longitude": -6.818857}
+{"station_id": "S-RAB-093", "name": "Takaddoum 09", "city": "Rabat", "district": "Takaddoum", "zone_type": "residentiel", "capacity": 19, "latitude": 34.000338, "longitude": -6.811515}
+{"station_id": "S-RAB-094", "name": "Youssoufia 01", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 17, "latitude": 33.990668, "longitude": -6.803447}
+{"station_id": "S-RAB-095", "name": "Youssoufia 02", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 16, "latitude": 33.99622, "longitude": -6.811073}
+{"station_id": "S-RAB-096", "name": "Youssoufia 03", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 14, "latitude": 33.991623, "longitude": -6.806171}
+{"station_id": "S-RAB-097", "name": "Youssoufia 04", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 12, "latitude": 33.997379, "longitude": -6.810492}
+{"station_id": "S-RAB-098", "name": "Youssoufia 05", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 19, "latitude": 33.995348, "longitude": -6.806531}
+{"station_id": "S-RAB-099", "name": "Youssoufia 06", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 19, "latitude": 33.991497, "longitude": -6.804158}
+{"station_id": "S-RAB-100", "name": "Youssoufia 07", "city": "Rabat", "district": "Youssoufia", "zone_type": "residentiel", "capacity": 25, "latitude": 33.999219, "longitude": -6.806917}
+{"station_id": "S-RAK-001", "name": "Gare de Marrakech (gare principale)", "city": "Marrakech", "district": "Gare de Marrakech", "zone_type": "gare", "capacity": 37, "latitude": 31.63, "longitude": -8.016}
+{"station_id": "S-RAK-002", "name": "Gare de Marrakech 02", "city": "Marrakech", "district": "Gare de Marrakech", "zone_type": "gare", "capacity": 36, "latitude": 31.631481, "longitude": -8.015555}
+{"station_id": "S-RAK-003", "name": "Gare de Marrakech 03", "city": "Marrakech", "district": "Gare de Marrakech", "zone_type": "gare", "capacity": 30, "latitude": 31.626327, "longitude": -8.01929}
+{"station_id": "S-RAK-004", "name": "Gare de Marrakech 04", "city": "Marrakech", "district": "Gare de Marrakech", "zone_type": "gare", "capacity": 39, "latitude": 31.631582, "longitude": -8.016453}
+{"station_id": "S-RAK-005", "name": "Jemaa el-Fna 01", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 23, "latitude": 31.629895, "longitude": -7.98847}
+{"station_id": "S-RAK-006", "name": "Jemaa el-Fna 02", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 20, "latitude": 31.626137, "longitude": -7.993889}
+{"station_id": "S-RAK-007", "name": "Jemaa el-Fna 03", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 23, "latitude": 31.623655, "longitude": -7.992637}
+{"station_id": "S-RAK-008", "name": "Jemaa el-Fna 04", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 30, "latitude": 31.623826, "longitude": -7.990478}
+{"station_id": "S-RAK-009", "name": "Jemaa el-Fna 05", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 28, "latitude": 31.620588, "longitude": -7.987933}
+{"station_id": "S-RAK-010", "name": "Jemaa el-Fna 06", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 20, "latitude": 31.624303, "longitude": -7.992304}
+{"station_id": "S-RAK-011", "name": "Jemaa el-Fna 07", "city": "Marrakech", "district": "Jemaa el-Fna", "zone_type": "tourisme", "capacity": 24, "latitude": 31.624727, "longitude": -7.99251}
+{"station_id": "S-RAK-012", "name": "Jardin Majorelle 01", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 16, "latitude": 31.638143, "longitude": -8.000283}
+{"station_id": "S-RAK-013", "name": "Jardin Majorelle 02", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 25, "latitude": 31.640267, "longitude": -7.999376}
+{"station_id": "S-RAK-014", "name": "Jardin Majorelle 03", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 15, "latitude": 31.641959, "longitude": -8.005434}
+{"station_id": "S-RAK-015", "name": "Jardin Majorelle 04", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 28, "latitude": 31.637485, "longitude": -8.004658}
+{"station_id": "S-RAK-016", "name": "Jardin Majorelle 05", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 30, "latitude": 31.640454, "longitude": -8.00347}
+{"station_id": "S-RAK-017", "name": "Jardin Majorelle 06", "city": "Marrakech", "district": "Jardin Majorelle", "zone_type": "tourisme", "capacity": 21, "latitude": 31.641967, "longitude": -8.008297}
+{"station_id": "S-RAK-018", "name": "Menara 01", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 24, "latitude": 31.616894, "longitude": -8.020602}
+{"station_id": "S-RAK-019", "name": "Menara 02", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 18, "latitude": 31.61386, "longitude": -8.02697}
+{"station_id": "S-RAK-020", "name": "Menara 03", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 22, "latitude": 31.614373, "longitude": -8.023784}
+{"station_id": "S-RAK-021", "name": "Menara 04", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 15, "latitude": 31.613309, "longitude": -8.018052}
+{"station_id": "S-RAK-022", "name": "Menara 05", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 18, "latitude": 31.618338, "longitude": -8.0204}
+{"station_id": "S-RAK-023", "name": "Menara 06", "city": "Marrakech", "district": "Menara", "zone_type": "tourisme", "capacity": 19, "latitude": 31.617709, "longitude": -8.020107}
+{"station_id": "S-RAK-024", "name": "Koutoubia 01", "city": "Marrakech", "district": "Koutoubia", "zone_type": "tourisme", "capacity": 23, "latitude": 31.623207, "longitude": -7.998071}
+{"station_id": "S-RAK-025", "name": "Koutoubia 02", "city": "Marrakech", "district": "Koutoubia", "zone_type": "tourisme", "capacity": 30, "latitude": 31.620547, "longitude": -7.993252}
+{"station_id": "S-RAK-026", "name": "Koutoubia 03", "city": "Marrakech", "district": "Koutoubia", "zone_type": "tourisme", "capacity": 27, "latitude": 31.621476, "longitude": -7.994689}
+{"station_id": "S-RAK-027", "name": "Koutoubia 04", "city": "Marrakech", "district": "Koutoubia", "zone_type": "tourisme", "capacity": 19, "latitude": 31.622091, "longitude": -7.995316}
+{"station_id": "S-RAK-028", "name": "Koutoubia 05", "city": "Marrakech", "district": "Koutoubia", "zone_type": "tourisme", "capacity": 28, "latitude": 31.623177, "longitude": -7.987896}
+{"station_id": "S-RAK-029", "name": "Palmeraie 01", "city": "Marrakech", "district": "Palmeraie", "zone_type": "tourisme", "capacity": 23, "latitude": 31.670738, "longitude": -7.973589}
+{"station_id": "S-RAK-030", "name": "Palmeraie 02", "city": "Marrakech", "district": "Palmeraie", "zone_type": "tourisme", "capacity": 24, "latitude": 31.669, "longitude": -7.964385}
+{"station_id": "S-RAK-031", "name": "Palmeraie 03", "city": "Marrakech", "district": "Palmeraie", "zone_type": "tourisme", "capacity": 30, "latitude": 31.665677, "longitude": -7.97279}
+{"station_id": "S-RAK-032", "name": "Palmeraie 04", "city": "Marrakech", "district": "Palmeraie", "zone_type": "tourisme", "capacity": 30, "latitude": 31.665266, "longitude": -7.968059}
+{"station_id": "S-RAK-033", "name": "Palmeraie 05", "city": "Marrakech", "district": "Palmeraie", "zone_type": "tourisme", "capacity": 27, "latitude": 31.667001, "longitude": -7.971192}
+{"station_id": "S-RAK-034", "name": "Gueliz 01", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 26, "latitude": 31.632415, "longitude": -8.006155}
+{"station_id": "S-RAK-035", "name": "Gueliz 02", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 32, "latitude": 31.634375, "longitude": -8.003746}
+{"station_id": "S-RAK-036", "name": "Gueliz 03", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 21, "latitude": 31.634416, "longitude": -8.01302}
+{"station_id": "S-RAK-037", "name": "Gueliz 04", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 32, "latitude": 31.631003, "longitude": -8.009397}
+{"station_id": "S-RAK-038", "name": "Gueliz 05", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 24, "latitude": 31.632272, "longitude": -8.013369}
+{"station_id": "S-RAK-039", "name": "Gueliz 06", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 30, "latitude": 31.637691, "longitude": -8.008973}
+{"station_id": "S-RAK-040", "name": "Gueliz 07", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 34, "latitude": 31.637536, "longitude": -8.014196}
+{"station_id": "S-RAK-041", "name": "Gueliz 08", "city": "Marrakech", "district": "Gueliz", "zone_type": "centre_affaires", "capacity": 20, "latitude": 31.63544, "longitude": -8.011066}
+{"station_id": "S-RAK-042", "name": "Hivernage 01", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 24, "latitude": 31.619132, "longitude": -8.010117}
+{"station_id": "S-RAK-043", "name": "Hivernage 02", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 28, "latitude": 31.62329, "longitude": -8.014698}
+{"station_id": "S-RAK-044", "name": "Hivernage 03", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 22, "latitude": 31.621895, "longitude": -8.016447}
+{"station_id": "S-RAK-045", "name": "Hivernage 04", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 32, "latitude": 31.625983, "longitude": -8.017675}
+{"station_id": "S-RAK-046", "name": "Hivernage 05", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 35, "latitude": 31.61932, "longitude": -8.017421}
+{"station_id": "S-RAK-047", "name": "Hivernage 06", "city": "Marrakech", "district": "Hivernage", "zone_type": "centre_affaires", "capacity": 22, "latitude": 31.627907, "longitude": -8.011678}
+{"station_id": "S-RAK-048", "name": "Universite Cadi Ayyad 01", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 24, "latitude": 31.643954, "longitude": -8.022811}
+{"station_id": "S-RAK-049", "name": "Universite Cadi Ayyad 02", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 26, "latitude": 31.644891, "longitude": -8.026322}
+{"station_id": "S-RAK-050", "name": "Universite Cadi Ayyad 03", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 21, "latitude": 31.645347, "longitude": -8.026249}
+{"station_id": "S-RAK-051", "name": "Universite Cadi Ayyad 04", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 20, "latitude": 31.643763, "longitude": -8.023959}
+{"station_id": "S-RAK-052", "name": "Universite Cadi Ayyad 05", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 24, "latitude": 31.64533, "longitude": -8.021301}
+{"station_id": "S-RAK-053", "name": "Universite Cadi Ayyad 06", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 23, "latitude": 31.642074, "longitude": -8.018401}
+{"station_id": "S-RAK-054", "name": "Universite Cadi Ayyad 07", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 22, "latitude": 31.641404, "longitude": -8.021857}
+{"station_id": "S-RAK-055", "name": "Universite Cadi Ayyad 08", "city": "Marrakech", "district": "Universite Cadi Ayyad", "zone_type": "universite", "capacity": 26, "latitude": 31.646954, "longitude": -8.018757}
+{"station_id": "S-RAK-056", "name": "Daoudiate 01", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 14, "latitude": 31.650244, "longitude": -8.000024}
+{"station_id": "S-RAK-057", "name": "Daoudiate 02", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 24, "latitude": 31.648318, "longitude": -8.007325}
+{"station_id": "S-RAK-058", "name": "Daoudiate 03", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 24, "latitude": 31.652719, "longitude": -8.004811}
+{"station_id": "S-RAK-059", "name": "Daoudiate 04", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 15, "latitude": 31.647752, "longitude": -8.0104}
+{"station_id": "S-RAK-060", "name": "Daoudiate 05", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 19, "latitude": 31.651379, "longitude": -8.00558}
+{"station_id": "S-RAK-061", "name": "Daoudiate 06", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 18, "latitude": 31.64617, "longitude": -8.002683}
+{"station_id": "S-RAK-062", "name": "Daoudiate 07", "city": "Marrakech", "district": "Daoudiate", "zone_type": "residentiel", "capacity": 22, "latitude": 31.648828, "longitude": -8.000948}
+{"station_id": "S-RAK-063", "name": "Massira 01", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 22, "latitude": 31.613902, "longitude": -8.061369}
+{"station_id": "S-RAK-064", "name": "Massira 02", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 19, "latitude": 31.606366, "longitude": -8.067168}
+{"station_id": "S-RAK-065", "name": "Massira 03", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 22, "latitude": 31.610385, "longitude": -8.065821}
+{"station_id": "S-RAK-066", "name": "Massira 04", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 11, "latitude": 31.607415, "longitude": -8.066335}
+{"station_id": "S-RAK-067", "name": "Massira 05", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 19, "latitude": 31.609844, "longitude": -8.071037}
+{"station_id": "S-RAK-068", "name": "Massira 06", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 21, "latitude": 31.610591, "longitude": -8.059469}
+{"station_id": "S-RAK-069", "name": "Massira 07", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 18, "latitude": 31.610927, "longitude": -8.062245}
+{"station_id": "S-RAK-070", "name": "Massira 08", "city": "Marrakech", "district": "Massira", "zone_type": "residentiel", "capacity": 14, "latitude": 31.609194, "longitude": -8.070124}
+{"station_id": "S-RAK-071", "name": "Mhamid 01", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 11, "latitude": 31.593509, "longitude": -8.03286}
+{"station_id": "S-RAK-072", "name": "Mhamid 02", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 21, "latitude": 31.587209, "longitude": -8.028722}
+{"station_id": "S-RAK-073", "name": "Mhamid 03", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 19, "latitude": 31.593892, "longitude": -8.027095}
+{"station_id": "S-RAK-074", "name": "Mhamid 04", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 16, "latitude": 31.587343, "longitude": -8.028169}
+{"station_id": "S-RAK-075", "name": "Mhamid 05", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 21, "latitude": 31.5881, "longitude": -8.030564}
+{"station_id": "S-RAK-076", "name": "Mhamid 06", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 15, "latitude": 31.593361, "longitude": -8.032384}
+{"station_id": "S-RAK-077", "name": "Mhamid 07", "city": "Marrakech", "district": "Mhamid", "zone_type": "residentiel", "capacity": 25, "latitude": 31.591236, "longitude": -8.032861}
+{"station_id": "S-RAK-078", "name": "Sidi Youssef Ben Ali 01", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 20, "latitude": 31.608516, "longitude": -7.964024}
+{"station_id": "S-RAK-079", "name": "Sidi Youssef Ben Ali 02", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 12, "latitude": 31.605262, "longitude": -7.968878}
+{"station_id": "S-RAK-080", "name": "Sidi Youssef Ben Ali 03", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 22, "latitude": 31.611978, "longitude": -7.970496}
+{"station_id": "S-RAK-081", "name": "Sidi Youssef Ben Ali 04", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 21, "latitude": 31.611783, "longitude": -7.975862}
+{"station_id": "S-RAK-082", "name": "Sidi Youssef Ben Ali 05", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 18, "latitude": 31.608723, "longitude": -7.96883}
+{"station_id": "S-RAK-083", "name": "Sidi Youssef Ben Ali 06", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 18, "latitude": 31.60621, "longitude": -7.968701}
+{"station_id": "S-RAK-084", "name": "Sidi Youssef Ben Ali 07", "city": "Marrakech", "district": "Sidi Youssef Ben Ali", "zone_type": "residentiel", "capacity": 21, "latitude": 31.611811, "longitude": -7.974346}
+{"station_id": "S-RAK-085", "name": "Targa 01", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 10, "latitude": 31.64518, "longitude": -8.047927}
+{"station_id": "S-RAK-086", "name": "Targa 02", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 20, "latitude": 31.648975, "longitude": -8.051742}
+{"station_id": "S-RAK-087", "name": "Targa 03", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 12, "latitude": 31.645923, "longitude": -8.044041}
+{"station_id": "S-RAK-088", "name": "Targa 04", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 19, "latitude": 31.640811, "longitude": -8.048876}
+{"station_id": "S-RAK-089", "name": "Targa 05", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 11, "latitude": 31.648227, "longitude": -8.046586}
+{"station_id": "S-RAK-090", "name": "Targa 06", "city": "Marrakech", "district": "Targa", "zone_type": "residentiel", "capacity": 25, "latitude": 31.643244, "longitude": -8.044197}
+{"station_id": "S-TNG-001", "name": "Tanger-Ville (gare principale)", "city": "Tanger", "district": "Tanger-Ville", "zone_type": "gare", "capacity": 31, "latitude": 35.77, "longitude": -5.79}
+{"station_id": "S-TNG-002", "name": "Tanger-Ville 02", "city": "Tanger", "district": "Tanger-Ville", "zone_type": "gare", "capacity": 32, "latitude": 35.771276, "longitude": -5.791347}
+{"station_id": "S-TNG-003", "name": "Tanger-Ville 03", "city": "Tanger", "district": "Tanger-Ville", "zone_type": "gare", "capacity": 38, "latitude": 35.767684, "longitude": -5.786999}
+{"station_id": "S-TNG-004", "name": "Tanger-Ville 04", "city": "Tanger", "district": "Tanger-Ville", "zone_type": "gare", "capacity": 32, "latitude": 35.769831, "longitude": -5.794296}
+{"station_id": "S-TNG-005", "name": "Medina de Tanger 01", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 30, "latitude": 35.785147, "longitude": -5.818169}
+{"station_id": "S-TNG-006", "name": "Medina de Tanger 02", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 23, "latitude": 35.791923, "longitude": -5.814948}
+{"station_id": "S-TNG-007", "name": "Medina de Tanger 03", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 29, "latitude": 35.78733, "longitude": -5.812127}
+{"station_id": "S-TNG-008", "name": "Medina de Tanger 04", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 26, "latitude": 35.788313, "longitude": -5.808586}
+{"station_id": "S-TNG-009", "name": "Medina de Tanger 05", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 26, "latitude": 35.787332, "longitude": -5.814926}
+{"station_id": "S-TNG-010", "name": "Medina de Tanger 06", "city": "Tanger", "district": "Medina de Tanger", "zone_type": "tourisme", "capacity": 18, "latitude": 35.787785, "longitude": -5.811387}
+{"station_id": "S-TNG-011", "name": "Cap Spartel 01", "city": "Tanger", "district": "Cap Spartel", "zone_type": "tourisme", "capacity": 17, "latitude": 35.79236, "longitude": -5.928782}
+{"station_id": "S-TNG-012", "name": "Cap Spartel 02", "city": "Tanger", "district": "Cap Spartel", "zone_type": "tourisme", "capacity": 15, "latitude": 35.787239, "longitude": -5.927205}
+{"station_id": "S-TNG-013", "name": "Cap Spartel 03", "city": "Tanger", "district": "Cap Spartel", "zone_type": "tourisme", "capacity": 19, "latitude": 35.789393, "longitude": -5.921707}
+{"station_id": "S-TNG-014", "name": "Plage Malabata 01", "city": "Tanger", "district": "Plage Malabata", "zone_type": "plage", "capacity": 23, "latitude": 35.781328, "longitude": -5.764338}
+{"station_id": "S-TNG-015", "name": "Plage Malabata 02", "city": "Tanger", "district": "Plage Malabata", "zone_type": "plage", "capacity": 18, "latitude": 35.780521, "longitude": -5.767045}
+{"station_id": "S-TNG-016", "name": "Plage Malabata 03", "city": "Tanger", "district": "Plage Malabata", "zone_type": "plage", "capacity": 24, "latitude": 35.781854, "longitude": -5.766954}
+{"station_id": "S-TNG-017", "name": "Plage Malabata 04", "city": "Tanger", "district": "Plage Malabata", "zone_type": "plage", "capacity": 17, "latitude": 35.780181, "longitude": -5.770275}
+{"station_id": "S-TNG-018", "name": "Plage Malabata 05", "city": "Tanger", "district": "Plage Malabata", "zone_type": "plage", "capacity": 17, "latitude": 35.774814, "longitude": -5.771651}
+{"station_id": "S-TNG-019", "name": "Corniche de Tanger 01", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 17, "latitude": 35.780194, "longitude": -5.801639}
+{"station_id": "S-TNG-020", "name": "Corniche de Tanger 02", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 18, "latitude": 35.779163, "longitude": -5.800784}
+{"station_id": "S-TNG-021", "name": "Corniche de Tanger 03", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 19, "latitude": 35.783116, "longitude": -5.799495}
+{"station_id": "S-TNG-022", "name": "Corniche de Tanger 04", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 23, "latitude": 35.778936, "longitude": -5.801519}
+{"station_id": "S-TNG-023", "name": "Corniche de Tanger 05", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 22, "latitude": 35.780674, "longitude": -5.799129}
+{"station_id": "S-TNG-024", "name": "Corniche de Tanger 06", "city": "Tanger", "district": "Corniche de Tanger", "zone_type": "plage", "capacity": 16, "latitude": 35.774262, "longitude": -5.800487}
+{"station_id": "S-TNG-025", "name": "Boulevard Pasteur 01", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 21, "latitude": 35.779644, "longitude": -5.806605}
+{"station_id": "S-TNG-026", "name": "Boulevard Pasteur 02", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 29, "latitude": 35.782861, "longitude": -5.814073}
+{"station_id": "S-TNG-027", "name": "Boulevard Pasteur 03", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 21, "latitude": 35.782555, "longitude": -5.812008}
+{"station_id": "S-TNG-028", "name": "Boulevard Pasteur 04", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 33, "latitude": 35.782091, "longitude": -5.816437}
+{"station_id": "S-TNG-029", "name": "Boulevard Pasteur 05", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 34, "latitude": 35.774544, "longitude": -5.810664}
+{"station_id": "S-TNG-030", "name": "Boulevard Pasteur 06", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 24, "latitude": 35.780277, "longitude": -5.810125}
+{"station_id": "S-TNG-031", "name": "Boulevard Pasteur 07", "city": "Tanger", "district": "Boulevard Pasteur", "zone_type": "centre_affaires", "capacity": 30, "latitude": 35.778784, "longitude": -5.809318}
+{"station_id": "S-TNG-032", "name": "Tanger City Center 01", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 29, "latitude": 35.769277, "longitude": -5.798355}
+{"station_id": "S-TNG-033", "name": "Tanger City Center 02", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 23, "latitude": 35.769137, "longitude": -5.798752}
+{"station_id": "S-TNG-034", "name": "Tanger City Center 03", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 26, "latitude": 35.775612, "longitude": -5.792104}
+{"station_id": "S-TNG-035", "name": "Tanger City Center 04", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 33, "latitude": 35.774696, "longitude": -5.798817}
+{"station_id": "S-TNG-036", "name": "Tanger City Center 05", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 33, "latitude": 35.768995, "longitude": -5.794886}
+{"station_id": "S-TNG-037", "name": "Tanger City Center 06", "city": "Tanger", "district": "Tanger City Center", "zone_type": "centre_affaires", "capacity": 30, "latitude": 35.770237, "longitude": -5.790758}
+{"station_id": "S-TNG-038", "name": "Universite Abdelmalek Essaadi 01", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 22, "latitude": 35.746905, "longitude": -5.836153}
+{"station_id": "S-TNG-039", "name": "Universite Abdelmalek Essaadi 02", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 21, "latitude": 35.745591, "longitude": -5.839114}
+{"station_id": "S-TNG-040", "name": "Universite Abdelmalek Essaadi 03", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 21, "latitude": 35.754096, "longitude": -5.836651}
+{"station_id": "S-TNG-041", "name": "Universite Abdelmalek Essaadi 04", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 22, "latitude": 35.74676, "longitude": -5.835888}
+{"station_id": "S-TNG-042", "name": "Universite Abdelmalek Essaadi 05", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 28, "latitude": 35.746559, "longitude": -5.842561}
+{"station_id": "S-TNG-043", "name": "Universite Abdelmalek Essaadi 06", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 26, "latitude": 35.748054, "longitude": -5.844362}
+{"station_id": "S-TNG-044", "name": "Universite Abdelmalek Essaadi 07", "city": "Tanger", "district": "Universite Abdelmalek Essaadi", "zone_type": "universite", "capacity": 26, "latitude": 35.748374, "longitude": -5.843404}
+{"station_id": "S-TNG-045", "name": "Beni Makada 01", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 19, "latitude": 35.754092, "longitude": -5.831086}
+{"station_id": "S-TNG-046", "name": "Beni Makada 02", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 16, "latitude": 35.75251, "longitude": -5.820868}
+{"station_id": "S-TNG-047", "name": "Beni Makada 03", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 13, "latitude": 35.752893, "longitude": -5.824708}
+{"station_id": "S-TNG-048", "name": "Beni Makada 04", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 13, "latitude": 35.752008, "longitude": -5.826361}
+{"station_id": "S-TNG-049", "name": "Beni Makada 05", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 23, "latitude": 35.750794, "longitude": -5.827604}
+{"station_id": "S-TNG-050", "name": "Beni Makada 06", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 10, "latitude": 35.759892, "longitude": -5.825972}
+{"station_id": "S-TNG-051", "name": "Beni Makada 07", "city": "Tanger", "district": "Beni Makada", "zone_type": "residentiel", "capacity": 18, "latitude": 35.752698, "longitude": -5.829338}
+{"station_id": "S-TNG-052", "name": "Mesnana 01", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 19, "latitude": 35.749866, "longitude": -5.858882}
+{"station_id": "S-TNG-053", "name": "Mesnana 02", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 15, "latitude": 35.746932, "longitude": -5.854866}
+{"station_id": "S-TNG-054", "name": "Mesnana 03", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 22, "latitude": 35.745403, "longitude": -5.862507}
+{"station_id": "S-TNG-055", "name": "Mesnana 04", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 10, "latitude": 35.749919, "longitude": -5.861749}
+{"station_id": "S-TNG-056", "name": "Mesnana 05", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 22, "latitude": 35.748397, "longitude": -5.860383}
+{"station_id": "S-TNG-057", "name": "Mesnana 06", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 21, "latitude": 35.748112, "longitude": -5.85638}
+{"station_id": "S-TNG-058", "name": "Mesnana 07", "city": "Tanger", "district": "Mesnana", "zone_type": "residentiel", "capacity": 12, "latitude": 35.748644, "longitude": -5.85669}
+{"station_id": "S-TNG-059", "name": "Iberia 01", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 11, "latitude": 35.777832, "longitude": -5.819823}
+{"station_id": "S-TNG-060", "name": "Iberia 02", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 23, "latitude": 35.774387, "longitude": -5.819599}
+{"station_id": "S-TNG-061", "name": "Iberia 03", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 18, "latitude": 35.77149, "longitude": -5.823351}
+{"station_id": "S-TNG-062", "name": "Iberia 04", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 21, "latitude": 35.772505, "longitude": -5.825239}
+{"station_id": "S-TNG-063", "name": "Iberia 05", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 25, "latitude": 35.774267, "longitude": -5.820739}
+{"station_id": "S-TNG-064", "name": "Iberia 06", "city": "Tanger", "district": "Iberia", "zone_type": "residentiel", "capacity": 17, "latitude": 35.773596, "longitude": -5.820499}
+{"station_id": "S-TNG-065", "name": "Branes 01", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 10, "latitude": 35.75725, "longitude": -5.84744}
+{"station_id": "S-TNG-066", "name": "Branes 02", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 14, "latitude": 35.762295, "longitude": -5.846012}
+{"station_id": "S-TNG-067", "name": "Branes 03", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 13, "latitude": 35.758844, "longitude": -5.839371}
+{"station_id": "S-TNG-068", "name": "Branes 04", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 15, "latitude": 35.759991, "longitude": -5.845584}
+{"station_id": "S-TNG-069", "name": "Branes 05", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 17, "latitude": 35.758103, "longitude": -5.845485}
+{"station_id": "S-TNG-070", "name": "Branes 06", "city": "Tanger", "district": "Branes", "zone_type": "residentiel", "capacity": 21, "latitude": 35.761907, "longitude": -5.849068}

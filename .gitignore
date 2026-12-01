@@ -1,0 +1,15 @@
+# Données générées (reproductibles avec producer.py --seed 42)
+data/trips_history.jsonl
+data/*.parquet
+
+# Spark / Jupyter
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+__pycache__/
+*.pyc
+
+# Système
+.DS_Store

@@ -1,0 +1,6 @@
+{
+  "ca_par_ville": 1.335,
+  "duree_moyenne": 1.388,
+  "top5_stations": 1.422,
+  "note": "médiane de 3 exécutions, pipeline complet depuis s3a (lecture + parsing + filtre + agrégation)"
+}
