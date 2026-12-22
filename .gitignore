@@ -1,6 +1,7 @@
 # Données générées (reproductibles avec producer.py --seed 42)
 data/trips_history.jsonl
 data/*.parquet
+data/producer.log
 
 # Spark / Jupyter
 .ipynb_checkpoints/

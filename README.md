@@ -3,14 +3,16 @@
 Projet **Écosystème Big Data 2** — EMSI 5e année, 2026–2027.
 Pipeline : `producer.py → Kafka (topic trips) → Spark → MinIO (Bronze → Silver → Gold)`.
 
-**Binôme :** Houcine MERKAZI · Chams Eddine ELHIMDI — classe 4IA / DATA8
+**Binôme :** Houcine MERKAZI · Chams Eddine ELHIMDI — classe 5IA / DATA
 
 ## État d'avancement
 
 | Jalon | Contenu | Statut |
 |---|---|---|
-| Jalon 1 | Partie 1 (cluster), Partie 2 (RDD), Partie 3 (Spark SQL / DataFrames) | ✅ livré — rapport : `rapport/Rapport_Jalon1_Pedali_Merkazi_Elhimdi.pdf` |
-| Jalon 2 | Partie 4 (Structured Streaming), Partie 5 (pipeline Spark–Kafka, Delta Lake), Partie 6 (GraphX / GraphFrames) | ⏳ à venir |
+| Jalon 1 | Partie 1 (cluster), Partie 2 (RDD), Partie 3 (Spark SQL / DataFrames) | ✅ livré |
+| Jalon 2 | Partie 4 (Structured Streaming) : notebook `04_structured_streaming.ipynb`. Partie 5 (pipeline Spark–Kafka, Delta Lake) : notebook `05_pipeline_production.ipynb`. Partie 6 (GraphFrames, GraphX) : notebook `06_graphes.ipynb` et `scala/graphx_analysis.scala` | ✅ livré |
+
+**Rapport (parties 1 à 6) :** [`rapport/Rapport_Final_Pedali_Merkazi_Elhimdi.pdf`](rapport/Rapport_Final_Pedali_Merkazi_Elhimdi.pdf)
 
 | Composant | Version | Image Docker |
 |---|---|---|
@@ -19,6 +21,7 @@ Pipeline : `producer.py → Kafka (topic trips) → Spark → MinIO (Bronze → 
 | MinIO (S3) + client mc | dernière version Chainguard | `cgr.dev/chainguard/minio`, `cgr.dev/chainguard/minio-client` |
 | Jupyter Lab + PySpark | 4.2.5 / 3.5.3 | même image que Spark |
 | Connecteurs | hadoop-aws 3.3.4, spark-sql-kafka 3.5.3, delta-spark 3.2.0 | ajoutés dans l'image |
+| Graphes | GraphX 3.5.3 (inclus dans Spark), GraphFrames 0.10.1 pour Spark 3 / Scala 2.12 | jars Maven Central + `graphframes-py 0.10.1` |
 
 > MinIO a retiré ses images officielles (`minio/minio`, `minio/mc`) de Docker Hub en septembre 2026 :
 > le projet utilise les images Chainguard, gratuites et construites depuis les sources.
@@ -28,7 +31,8 @@ Pipeline : `producer.py → Kafka (topic trips) → Spark → MinIO (Bronze → 
 - **Hôte** : Docker Desktop ≥ 4.x avec Docker Compose v2 (`docker compose`), aucune autre installation requise.
 - **Jars ajoutés à l'image Spark** (`docker/spark/Dockerfile`) : `hadoop-aws 3.3.4`, `aws-java-sdk-bundle 1.12.262`,
   `spark-sql-kafka-0-10_2.12 3.5.3`, `spark-token-provider-kafka-0-10_2.12 3.5.3`, `kafka-clients 3.4.1`,
-  `commons-pool2 2.11.1`, `delta-spark_2.12 3.2.0`, `delta-storage 3.2.0`.
+  `commons-pool2 2.11.1`, `delta-spark_2.12 3.2.0`, `delta-storage 3.2.0`,
+  `graphframes-spark3_2.12 0.10.1`, `graphframes-graphx-spark3_2.12 0.10.1`.
 - **Paquets Python** (dans l'image) : `pyspark 3.5.3` (fourni par Spark), `jupyterlab 4.2.5`, `numpy 1.26.4`,
   `pandas 2.2.3`, `pyarrow 17.0.0`, `matplotlib 3.9.2`, `kafka-python 2.0.2`.
 - **Générateur** : `producer.py` n'utilise que la bibliothèque standard en mode `file` ; `kafka-python` en mode `kafka`.
@@ -54,8 +58,14 @@ pedali-bigdata/
 ├── notebooks/
 │   ├── 01_cluster_setup.ipynb  # Partie 1 : cluster
 │   ├── 02_rdd_batch.ipynb      # Partie 2 : RDD (génère aussi l'historique)
-│   └── 03_sql_dataframes.ipynb # Partie 3 : Spark SQL / DataFrames, couche Silver
-├── rapport/                    # rapport PDF du Jalon 1
+│   ├── 03_sql_dataframes.ipynb # Partie 3 : Spark SQL / DataFrames, couche Silver
+│   ├── 04_structured_streaming.ipynb # Partie 4 : Kafka -> console, Bronze, watermark
+│   ├── 05_pipeline_production.ipynb # Partie 5 : Silver, Gold (Delta Lake), reprise après arrêt
+│   ├── 06_graphes.ipynb        # Partie 6 : GraphFrames, comparaison, rééquilibrage, cartes
+│   └── pedali_commun.py        # session, schémas, producteur (Jalon 2)
+├── scala/graphx_analysis.scala # Partie 6 : GraphX (degrés, PageRank, composantes, plus courts chemins)
+├── verifier_jalon1.py         # ré-exécute les notebooks et contrôle les résultats
+├── rapport/                    # rapport final (parties 1 à 6)
 └── captures/                   # captures d'écran obligatoires (preuves)
 ```
 
@@ -98,25 +108,57 @@ Dans Jupyter (http://localhost:8888), exécuter les notebooks **dans l'ordre**, 
 | Notebook | Partie | Captures pour le rapport |
 |---|---|---|
 | `01_cluster_setup.ipynb` | 1 — cluster | Spark Master UI (2 Workers ALIVE), console MinIO (bucket `lake`) |
-| `02_rdd_batch.ipynb` | 2 — RDD | DAG du job « P2 - CA par ville » (http://localhost:4040), sortie de `toDebugString` |
-| `03_sql_dataframes.ipynb` | 3 — SQL / DataFrames | sortie de `explain(True)`, onglet SQL de la Spark UI (BroadcastHashJoin), DAG d'un job, dossiers `city=...` dans MinIO |
+| `02_rdd_batch.ipynb` | 2 — RDD | DAG et stages du job « P2 - CA par ville » (http://localhost:4040), sortie de `toDebugString` |
+| `03_sql_dataframes.ipynb` | 3 — SQL / DataFrames | sortie de `explain(True)`, onglet SQL de la Spark UI (BroadcastHashJoin), DAG et stages du job « P3 - Jointure trajets x stations », dossiers `city=...` dans MinIO |
+
+## Jalon 2 — exécution des notebooks
+
+| Notebook | Partie | Captures pour le rapport |
+|---|---|---|
+| `04_structured_streaming.ipynb` | 4 — Structured Streaming (≈ 6 min) | sink console avec plusieurs micro-batches, exemple d'événement écarté par le watermark, `bronze/trips_raw/` dans MinIO |
+| `05_pipeline_production.ipynb` | 5 — pipeline de production (≈ 13 min) | reprise au bon offset, comptages avant / après, `DESCRIBE HISTORY`, `kafka-consumer-groups.sh --describe`, `mc ls --recursive` |
+| `06_graphes.ipynb` | 6 — GraphFrames et GraphX (≈ 4 min) | motifs, PageRank GraphX, comparaison des degrés, stations à rééquilibrer, export Parquet, cartes |
+
+Les notebooks 04 et 05 démarrent et arrêtent eux-mêmes le producteur (journal : `data/producer.log`).
+Le notebook 06 s'appuie sur la couche Silver du Jalon 1 (`02` puis `03` déjà exécutés).
+
+**GraphFrames** est ajouté à l'image Spark : après une mise à jour du dépôt, relancer
+`docker compose build spark-master && docker compose up -d`.
+
+**GraphX (Scala)** est lancé par le notebook 06. Pour le lancer seul (aucun notebook ouvert) :
+
+```bash
+docker compose exec -T jupyter spark-shell --name Pedali-P6-GraphX -i scala/graphx_analysis.scala < /dev/null
+```
+
+### Vérification automatique (Jalon 1)
+
+```bash
+docker compose exec jupyter python3 verifier_jalon1.py
+```
+
+Ré-exécute les trois notebooks et contrôle les résultats attendus. Fermer d'abord les autres notebooks
+(*Kernel → Shut Down Kernel*). Les captures de la Spark UI se font à part, depuis un notebook ouvert.
 
 ## Générateur de données
 
 ```bash
 # Historique (Partie 2) : 50 000 événements -> data/trips_history.jsonl
-docker compose exec jupyter python producer/producer.py --mode file --n 50000
+docker compose exec jupyter python3 producer/producer.py --mode file --n 50000
 
 # Flux temps réel (Parties 4-5) : 20 événements/s dans le topic trips
-docker compose exec jupyter python producer/producer.py --mode kafka --rate 20
+docker compose exec jupyter python3 producer/producer.py --mode kafka --rate 20
 #   depuis le Mac (hors Docker) : pip install kafka-python
 #   python producer/producer.py --mode kafka --rate 20 --bootstrap localhost:9094
 
 # Régénérer le référentiel des stations (déterministe, seed 42)
-docker compose exec jupyter python producer/gen_stations.py
+docker compose exec jupyter python3 producer/gen_stations.py
 ```
 
-Le générateur est **déterministe** (`--seed 42`) : deux exécutions produisent le même historique.
+Le générateur est **déterministe** (`--seed 42`) : deux exécutions en mode `file` produisent le même historique.
+En mode `kafka`, chaque lancement ajoute sa date et son heure aux identifiants (`T-20261222150312-00000001`) :
+un redémarrage du producteur ne réutilise donc jamais un `trip_id` déjà publié, et le dédoublonnage
+`(trip_id, status)` ne supprime que les vrais doublons. Le préfixe peut être imposé avec `--run-id`.
 
 ### Données produites
 
@@ -157,8 +199,11 @@ docker compose run --rm mc ls --recursive local/lake/
 docker compose exec kafka /opt/kafka/bin/kafka-topics.sh --bootstrap-server kafka:9092 --describe --topic trips
 docker compose exec kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --all-groups
 
-# Arrêt (conserve les données MinIO) / arrêt complet avec suppression des volumes
+# Arrêt simple
 docker compose stop
+# Suppression des conteneurs : les volumes (données MinIO, topic et offsets Kafka) sont conservés
+docker compose down
+# Remise à zéro complète : supprime AUSSI les données MinIO et Kafka
 docker compose down -v
 ```
 

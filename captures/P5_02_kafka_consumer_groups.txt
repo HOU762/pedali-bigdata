@@ -1,0 +1,8 @@
+$ docker compose exec kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --all-groups
+
+Consumer group 'pedali-silver' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+pedali-silver   trips           2          3825            4045            220             -               -               -
+pedali-silver   trips           1          3741            3961            220             -               -               -
+pedali-silver   trips           0          3901            4135            234             -               -               -

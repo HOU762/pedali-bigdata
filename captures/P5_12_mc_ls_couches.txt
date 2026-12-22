@@ -1,0 +1,17 @@
+$ docker compose run --rm -T mc ls --recursive local/lake/ > data/mc_ls.txt      (1 520 objets)
+$ for d in bronze/ silver/ gold/; do grep " $d" data/mc_ls.txt | head -5; done
+[2026-12-22 15:25:33 UTC]  15MiB STANDARD bronze/history/trips_history.jsonl
+[2026-12-22 15:25:33 UTC]  75KiB STANDARD bronze/reference/stations.json
+[2026-12-22 15:52:26 UTC]   644B STANDARD bronze/trips_raw/_spark_metadata/0
+[2026-12-22 15:52:30 UTC]   644B STANDARD bronze/trips_raw/_spark_metadata/1
+[2026-12-22 15:54:45 UTC]   644B STANDARD bronze/trips_raw/_spark_metadata/10
+[2026-12-22 17:30:16 UTC]   259B STANDARD silver/trips_clean/_spark_metadata/0
+[2026-12-22 17:30:24 UTC] 2.0KiB STANDARD silver/trips_clean/_spark_metadata/1
+[2026-12-22 17:32:14 UTC] 2.0KiB STANDARD silver/trips_clean/_spark_metadata/10
+[2026-12-22 17:32:17 UTC] 2.0KiB STANDARD silver/trips_clean/_spark_metadata/11
+[2026-12-22 17:32:30 UTC] 2.0KiB STANDARD silver/trips_clean/_spark_metadata/12
+[2026-12-22 17:30:40 UTC] 1.3KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000000.json
+[2026-12-22 17:31:21 UTC]   553B STANDARD gold/kpi_city_10min/_delta_log/00000000000000000001.json
+[2026-12-22 17:31:47 UTC] 1.2KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000002.json
+[2026-12-22 17:32:14 UTC] 1.2KiB STANDARD gold/kpi_city_10min/_delta_log/00000000000000000003.json
+[2026-12-22 17:32:29 UTC]   553B STANDARD gold/kpi_city_10min/_delta_log/00000000000000000004.json

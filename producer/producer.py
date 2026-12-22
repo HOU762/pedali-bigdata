@@ -182,15 +182,18 @@ class Network:
 
 
 class TripFactory:
-    def __init__(self, net, rng):
+    def __init__(self, net, rng, run_id=""):
         self.net = net
         self.rng = rng
         self.trip_seq = 0
+        # Préfixe propre à chaque lancement (mode kafka) : sans lui, un redémarrage repartirait
+        # de T-00000001 et dropDuplicates(trip_id, status) supprimerait de vrais trajets.
+        self.id_prefix = f"T-{run_id}-" if run_id else "T-"
         self.stats = Counter()
 
     def _new_trip_id(self):
         self.trip_seq += 1
-        return f"T-{self.trip_seq:08d}"
+        return f"{self.id_prefix}{self.trip_seq:08d}"
 
     def _base(self, trip_id, user, vid, vtype, start, city):
         return {
@@ -470,6 +473,8 @@ def main():
     ap.add_argument("--rate", type=float, default=20.0, help="événements par seconde (mode kafka)")
     ap.add_argument("--speed", type=float, default=1.0,
                     help="accélération du temps simulé en mode kafka (1 = temps réel)")
+    ap.add_argument("--run-id", default=None,
+                    help="préfixe des trip_id en mode kafka (défaut : date et heure UTC du lancement)")
     ap.add_argument("--start-kafka", action="store_true",
                     help="en mode kafka, partir de --start au lieu de l'heure courante")
     args = ap.parse_args()
@@ -478,7 +483,11 @@ def main():
 
     rng = random.Random(args.seed)
     net = Network(load_stations(args.stations), rng)
-    factory = TripFactory(net, rng)
+    run_id = ""
+    if args.mode == "kafka":
+        run_id = args.run_id or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+        print(f"Identifiant de lancement : {run_id} (trip_id = T-{run_id}-00000001, ...)")
+    factory = TripFactory(net, rng, run_id)
     emitter = Emitter(rng)
     if args.mode == "file":
         run_file(args, factory, emitter)

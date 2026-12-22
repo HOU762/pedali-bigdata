@@ -38,6 +38,16 @@ ENV SPARK_HOME=/opt/spark \
     PATH=/opt/spark/bin:/opt/spark/sbin:$PATH
 RUN test -f /opt/spark/python/lib/py4j-0.10.9.7-src.zip && python3 -c "import pyspark; print('pyspark', pyspark.__version__)"
 
+# ---- GraphFrames (Partie 6) ----------------------------------------------------
+# 0.10.1 : version pour Spark 3 / Scala 2.12, publiée sur Maven Central en deux jars.
+# --no-deps : numpy est déjà installé, et pyspark ne doit pas être remplacé.
+ARG GRAPHFRAMES=0.10.1
+RUN set -eux; cd /opt/spark/jars; \
+    wget -q ${MAVEN}/io/graphframes/graphframes-spark3_2.12/${GRAPHFRAMES}/graphframes-spark3_2.12-${GRAPHFRAMES}.jar; \
+    wget -q ${MAVEN}/io/graphframes/graphframes-graphx-spark3_2.12/${GRAPHFRAMES}/graphframes-graphx-spark3_2.12-${GRAPHFRAMES}.jar; \
+    chmod 644 graphframes-*.jar; \
+    pip3 install --no-cache-dir --no-deps graphframes-py==${GRAPHFRAMES}
+
 COPY spark-defaults.conf /opt/spark/conf/spark-defaults.conf
 
 WORKDIR /workspace
